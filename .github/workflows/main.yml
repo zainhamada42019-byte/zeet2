@@ -27,7 +27,7 @@ jobs:
           ZIP=$(ls *.zip 2>/dev/null | head -n 1)
           if [ -n "$ZIP" ]; then
             echo "Unzipping $ZIP ..."
-            unzip -q "$ZIP"
+            unzip -o -q "$ZIP"
             ls -la
           fi
           if [ -f pubspec.yaml ]; then
